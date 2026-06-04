@@ -195,15 +195,19 @@
     }
 
     table {
-      border-spacing: 10px;
+      border-spacing: 0px;
     }
 
     th, td {
       vertical-align: top;
       padding-top: 10px;
-      padding-bottom: 20px;
-      padding-left: 30px;
-      padding-right: 40px;
+      padding-bottom: 10px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    tr:nth-child(odd) {
+      background-color: #e8f6f6;
     }
 
     .vertical-image {
@@ -274,7 +278,7 @@
 
     <div class="cv-section">
       <h2 style="color: #0278b3; text-align: left; font-size: 36px; padding-top: 40px; padding-bottom: 0px; padding-left: 40px; padding-right: 40px;">My Education</h2>
-      <table style="width:100%">
+      <table style="width:100%; padding-left: 20px; padding-right: 20px;">
         <tr>
           <td style="width:30%"><div>
             <h3 style="font-weight: 600; margin: 0; padding: 0;">Future Yard CIC SOUND CHECK</h3>
