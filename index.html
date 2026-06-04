@@ -1,0 +1,326 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umut Yelbaşı</title>
+  <style type="text/css">
+    body {
+      background-color: rgb(255, 255, 255);
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: #333;
+    }
+    .hero-overlay h1, 
+    .hero-overlay h3 {
+        line-height: 1;
+        margin: 10px 0;
+    }
+    h1 {
+      font-size: 30px;
+      margin: 0;
+      padding: 0;
+      font-weight: 500;
+    }
+    h2 {
+      font-size: 26px;
+      margin: 0;
+      padding: 0;
+      font-weight: 500;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+    }
+    p {
+      font-size: 15px;
+      margin: 0 0 15px 0;
+      padding: 0;
+      font-weight: 300;
+    }
+    section {
+      margin: 0;
+      padding: 20px 40px;
+    }
+    .button-link {
+      background-color: #0284c7;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      cursor: pointer;
+      border-radius: 2px;
+      font-size: 14px;
+      transition: background-color 0.2s;
+    }
+    .button-link:hover {
+      background-color: #0278b3;
+    }
+    .button-link svg {
+        vertical-align: middle;
+        margin-right: 8px;
+        stroke-width: 0px;
+    }
+    .button-link:hover svg {
+        fill: #ffffff;
+    }
+    .hero-container {
+        width: 100%;
+        height: 200px;
+        position: relative;
+    }
+    .hero-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+    .hero-overlay {
+    position: absolute;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        left: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        color: white;
+        background-image: linear-gradient(to left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.9));
+        padding: 0 40px;
+        box-sizing: border-box;
+        gap: 0px; 
+    }
+    .hero-overlay h1 {
+        font-size: 36px;
+        margin: 0;
+        padding: 0;
+        font-weight: 700;
+    }
+    
+    .content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    
+    .video-wrapper {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+    .video-wrapper iframe {
+        width: 100%;
+        height: 100%;
+    }
+
+    @media (max-width: 768px) {
+        .content-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+    }
+    .btn-group a,
+    .btn-group button {
+      background-color: #0284c7;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      cursor: pointer;
+      border-radius: 2px;
+      font-size: 14px;
+      transition: background-color 0.2s;
+    }
+    .btn-group a:not(:last-child),
+    .btn-group button:not(:last-child) {
+      border-right: none;
+    }
+    .btn-group:after {
+      content: "";
+      clear: both;
+      display: table;
+    }
+    
+    .btn-group a:hover,
+    .btn-group button:hover {
+      background-color: #0278b3;
+    }
+    .btn-group .social-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border: none;
+    }
+
+    .social-btn svg {
+        display: block; 
+        width: 20px;
+        height: 20px;
+    }
+
+    .cv-section {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    table {
+      border-spacing: 10px;
+    }
+
+    th, td {
+      vertical-align: top;
+      padding-top: 10px;
+      padding-bottom: 20px;
+      padding-left: 30px;
+      padding-right: 40px;
+    }
+
+    .vertical-image {
+        width: 500px;
+        max-width: 100%;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .vertical-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero-container">
+    <img src="Guitar-1.png" alt="Umut Yelbaşı">
+    <div class="hero-overlay">
+        <h1>Umut Yelbaşı</h1>
+        <h3 style="color: #0278b3;">Sound Engineer & Web Developer</h3>
+    </div>
+  </div>
+  
+  <section>
+    <div class="content-grid">
+      <div>
+        <h1 style="font-weight: 300; padding-bottom: 10px;">Hi, my name is <span style="font-weight: 700;">Umut Yelbaşı</span>.</h1>
+
+        <p>I am a sound engineer with a passion for web development and frontend design.</p>
+
+        <div class="vertical-image">
+            <img src="studio.png" alt="Portrait">
+        </div>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px; font-weight: 500;">Get In Touch:</h3>
+        <div class="btn-group">
+          <a href="mailto:umutyelbasi@gmail.com" class="social-btn">
+            <svg fill="#ffffff" width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="#ffffff">
+            <g id="SVGRepo_iconCarrier"> <g data-name="Layer 2"> <g data-name="email"> <rect width="24" height="24" opacity="0"/> <path d="M19 4H5a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-.67 2L12 10.75 5.67 6zM19 18H5a1 1 0 0 1-1-1V7.25l7.4 5.55a1 1 0 0 0 .6.2 1 1 0 0 0 .6-.2L20 7.25V17a1 1 0 0 1-1 1z"/> </g> </g> </g>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/uyelbasi_sound/" target="_blank" class="social-btn">
+            <svg viewBox="0 0 32 32" fill="#ffffff" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <g>
+                <path d="M22.3,8.4c-0.8,0-1.4,0.6-1.4,1.4c0,0.8,0.6,1.4,1.4,1.4c0.8,0,1.4-0.6,1.4-1.4C23.7,9,23.1,8.4,22.3,8.4z"/>
+                <path d="M16,10.2c-3.3,0-5.9,2.7-5.9,5.9s2.7,5.9,5.9,5.9s5.9-2.7,5.9-5.9S19.3,10.2,16,10.2z M16,19.9c-2.1,0-3.8-1.7-3.8-3.8 c0-2.1,1.7-3.8,3.8-3.8c2.1,0,3.8,1.7,3.8,3.8C19.8,18.2,18.1,19.9,16,19.9z"/>
+                <path d="M20.8,4h-9.5C7.2,4,4,7.2,4,11.2v9.5c0,4,3.2,7.2,7.2,7.2h9.5c4,0,7.2-3.2,7.2-7.2v-9.5C28,7.2,24.8,4,20.8,4z M25.7,20.8 c0,2.7-2.2,5-5,5h-9.5c-2.7,0-5-2.2-5-5v-9.5c0-2.7,2.2-5,5-5h9.5c2.7,0,5,2.2,5,5V20.8z"/>
+              </g>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/umutyelbasi/" target="_blank" class="social-btn">
+            <svg height="10" width="10" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 382 382" xml:space="preserve" fill="#000000">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"/>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
+              <g id="SVGRepo_iconCarrier"> <path style="fill:#ffffff;" d="M347.445,0H34.555C15.471,0,0,15.471,0,34.555v312.889C0,366.529,15.471,382,34.555,382h312.889 C366.529,382,382,366.529,382,347.444V34.555C382,15.471,366.529,0,347.445,0z M118.207,329.844c0,5.554-4.502,10.056-10.056,10.056 H65.345c-5.554,0-10.056-4.502-10.056-10.056V150.403c0-5.554,4.502-10.056,10.056-10.056h42.806 c5.554,0,10.056,4.502,10.056,10.056V329.844z M86.748,123.432c-22.459,0-40.666-18.207-40.666-40.666S64.289,42.1,86.748,42.1 s40.666,18.207,40.666,40.666S109.208,123.432,86.748,123.432z M341.91,330.654c0,5.106-4.14,9.246-9.246,9.246H286.73 c-5.106,0-9.246-4.14-9.246-9.246v-84.168c0-12.556,3.683-55.021-32.813-55.021c-28.309,0-34.051,29.066-35.204,42.11v97.079 c0,5.106-4.139,9.246-9.246,9.246h-44.426c-5.106,0-9.246-4.14-9.246-9.246V149.593c0-5.106,4.14-9.246,9.246-9.246h44.426 c5.106,0,9.246,4.14,9.246,9.246v15.655c10.497-15.753,26.097-27.912,59.312-27.912c73.552,0,73.131,68.716,73.131,106.472 L341.91,330.654L341.91,330.654z"/> </g>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube-nocookie.com/embed/N-4M9c-R9Do?si=7Nxdp7EUCnB7gvUP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="cv-section">
+      <h2 style="text-align: center; padding-top: 40px;">My Education</h2>
+      <table style="width:100%">
+        <tr>
+          <td style="width:30%"><div>
+            <h3 style="font-weight: 600; margin: 0; padding: 0;">Future Yard CIC SOUND CHECK</h3>
+            <h4 style="color: #0278b3; font-weight: 300; margin: 0; padding: 0;">Live Sound & Production Training Programme</h4>
+          </div></td>
+          <td><div>
+            <p style="margin: 0; padding-bottom: 14px;">SOUND CHECK is a training programme from Future Yard in partnership with The Learning Foundry. The course is designed to introduce young people to the skills they need to pursue careers in the live music industry.</p>
+            <p style="margin: 0; padding: 0;">I attended the course to improve my live sound engineering skills, to widen my network by meeting like-minded professionals, and to learn more about other parts of live production such as lights and event management.</p>
+          </div></td>
+        </tr>
+        <tr>
+          <td style="width:30%"><div>
+            <h3 style="font-weight: 600; margin: 0; padding: 0;">University of Glasgow</h3>
+            <h4 style="color: #0278b3; font-weight: 300; margin: 0; padding: 0;">MSc Sound Design and Audiovisual Practice</h4>
+          </div></td>
+          <td><div>
+            <p style="margin: 0; padding-bottom: 14px;">I completed my MSc in Sound Design and Audiovisual Practice at the University of Glasgow to get a more focused and specialised education on the areas of sound engineering that I'm interested in.</p>
+            <p style="margin: 0; padding: 0;">My final project was based on the concept of cymatics, and my write-up can be found in my portfolio.</p>
+          </div></td>
+        </tr>
+        <tr>
+          <td style="width:30%"><div>
+            <h3 style="font-weight: 600; margin: 0; padding: 0;">University of Salford</h3>
+            <h4 style="color: #0278b3; font-weight: 300; margin: 0; padding: 0;">BSc Sound Engineering and Production</h4>
+          </div></td>
+          <td><div>
+            <p style="margin: 0; padding-bottom: 14px;">I graduated from a three-year Bachelor of Science course in Sound Engineering and Production in June 2023. Modules I took include spatial audio, studio production, game audio design and sound design for visual media.</p>
+            <p style="margin: 0; padding: 0;">My final project and thesis was on the development of recording and production technologies from the 1960s to the 2020s.</p>
+          </div></td>
+        </tr>
+        <tr>
+          <td style="width:30%"><div>
+            <h3 style="font-weight: 600; margin: 0; padding: 0;">Berklee College of Music</h3>
+            <h4 style="color: #0278b3; font-weight: 300; margin: 0; padding: 0;">Five-Week Music Performance Intensive</h4>
+          </div></td>
+          <td><div>
+            <p style="margin: 0; padding-bottom: 14px;">During this five-week program, I worked with amazing musicians, attended lectures and workshops on jazz harmony, jazz theory, and jazz history, sang in the 5-week choir, and played piano with two ensembles at the final concert series.</p>
+          </div></td>
+        </tr>
+        <tr>
+          <td style="width:30%"><div>
+            <h3 style="font-weight: 600; margin: 0; padding: 0;">Mimar Sinan Fine Arts University State Conservatory</h3>
+            <h4 style="color: #0278b3; font-weight: 300; margin: 0; padding: 0;">Part-time Piano & Solfege Program</h4>
+          </div></td>
+          <td><div>
+            <p style="margin: 0; padding-bottom: 14px;">Following advice from Turkish jazz pianist Kerem Gorsev, I entered and passed the entrance exam for the conservatory and had a chance to work with assistant professor Birce Aslan Asman until my graduation in 2017.</p>
+          </div></td>
+        </tr>
+      </table>
+    </div>
+
+    <div style="margin-top: 20px;">
+      <h2>Other projects</h2>
+      <ol>
+        <li>Live sound engineering</li>
+        <li>Sound Design</li>
+        <li>Video editing</li>
+      </ol>
+    </div>
+  </section>
+</body>
+</html>
